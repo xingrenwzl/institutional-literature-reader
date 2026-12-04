@@ -1,0 +1,10 @@
+# Full texts and task outputs do not belong in the skill repository.
+*.pdf
+literature_runs/
+
+# Keep credentials and browser session material out of Git.
+.env
+.env.*
+*cookie*.json
+*cookies*.json
+*.cookies

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Institutional Literature Reader"
+  short_description: "通过学校授权获取全文并整理可追溯的文献笔记"
